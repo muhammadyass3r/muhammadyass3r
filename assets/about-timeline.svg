@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="100%">
+  <defs>
+    <linearGradient id="tlGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#7132FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="bdr2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7132FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes nodePulse {
+      0%, 100% { stroke: #7132FF; stroke-width: 1.8; }
+      50% { stroke: #E9D5FF; stroke-width: 3; }
+    }
+    @keyframes flowDown {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+  <rect x="2" y="2" width="916" height="260" rx="16" fill="#0A0910" stroke="rgba(158,123,255,0.42)" stroke-width="1.3"/>
+  <rect x="28" y="24" width="6" height="16" rx="3" fill="url(#bdr2)"/>
+  <text x="44" y="37" class="mono" font-size="12.5" font-weight="700" fill="#C4B5FD" letter-spacing="1.2">ABOUT &amp; SPEC-DRIVEN DELIVERY</text>
+  <line x1="28" y1="50" x2="892" y2="50" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+
+  <line x1="48" y1="78" x2="48" y2="230" stroke="rgba(158,123,255,0.22)" stroke-width="2"/>
+  <line x1="48" y1="78" x2="48" y2="230" stroke="url(#tlGrad)" stroke-width="2.4" stroke-dasharray="18 14" style="animation: flowDown 4s linear infinite;"/>
+  <circle cx="48" cy="78" r="6" fill="#0A0910" stroke="#9E7BFF" stroke-width="2" style="animation: nodePulse 3.6s ease-in-out 0.0s infinite;"/><circle cx="48" cy="78" r="2.6" fill="#C4B5FD"/><text x="68" y="82" class="mono" font-size="11.5" font-weight="700" fill="#9E7BFF">01</text><text x="92" y="82" class="sans" font-size="13.2" font-weight="700" fill="#F5F3FC">Discover</text><text x="248" y="82" class="sans" font-size="11.4" fill="#A29CBC">Map the bottleneck, user flow &amp; business stakes</text><circle cx="48" cy="116" r="6" fill="#0A0910" stroke="#9E7BFF" stroke-width="2" style="animation: nodePulse 3.6s ease-in-out 0.6s infinite;"/><circle cx="48" cy="116" r="2.6" fill="#C4B5FD"/><text x="68" y="120" class="mono" font-size="11.5" font-weight="700" fill="#9E7BFF">02</text><text x="92" y="120" class="sans" font-size="13.2" font-weight="700" fill="#F5F3FC">Plan (PRD)</text><text x="248" y="120" class="sans" font-size="11.4" fill="#A29CBC">Architecture, design system &amp; auth boundaries</text><circle cx="48" cy="154" r="6" fill="#0A0910" stroke="#9E7BFF" stroke-width="2" style="animation: nodePulse 3.6s ease-in-out 1.2s infinite;"/><circle cx="48" cy="154" r="2.6" fill="#C4B5FD"/><text x="68" y="158" class="mono" font-size="11.5" font-weight="700" fill="#9E7BFF">03</text><text x="92" y="158" class="sans" font-size="13.2" font-weight="700" fill="#F5F3FC">Build &amp; QA</text><text x="248" y="158" class="sans" font-size="11.4" fill="#A29CBC">Full-stack implementation &amp; edge-case testing</text><circle cx="48" cy="192" r="6" fill="#0A0910" stroke="#9E7BFF" stroke-width="2" style="animation: nodePulse 3.6s ease-in-out 1.8s infinite;"/><circle cx="48" cy="192" r="2.6" fill="#C4B5FD"/><text x="68" y="196" class="mono" font-size="11.5" font-weight="700" fill="#9E7BFF">04</text><text x="92" y="196" class="sans" font-size="13.2" font-weight="700" fill="#F5F3FC">Launch &amp; Hand Over</text><text x="248" y="196" class="sans" font-size="11.4" fill="#A29CBC">Analytics, routing, docs &amp; owner walkthrough</text><circle cx="48" cy="230" r="6" fill="#0A0910" stroke="#9E7BFF" stroke-width="2" style="animation: nodePulse 3.6s ease-in-out 2.4s infinite;"/><circle cx="48" cy="230" r="2.6" fill="#C4B5FD"/><text x="68" y="234" class="mono" font-size="11.5" font-weight="700" fill="#9E7BFF">05</text><text x="92" y="234" class="sans" font-size="13.2" font-weight="700" fill="#F5F3FC">Support</text><text x="248" y="234" class="sans" font-size="11.4" fill="#A29CBC">Continuous iteration as operations scale</text>
+
+  <line x1="538" y1="68" x2="538" y2="236" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="558" y="68" width="334" height="170" rx="12" fill="#110F1D" stroke="rgba(158,123,255,0.26)" stroke-width="1"/>
+  <text x="578" y="96" class="mono" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="0.9">● ACTIVE ENGINEERING ROUTE</text>
+  <text x="578" y="124" class="sans" font-size="12.6" fill="#EDE9FA">Shipping conversion websites, Headless CMS</text>
+  <text x="578" y="143" class="sans" font-size="12.6" fill="#EDE9FA">&amp; growth systems for founders today —</text>
+  <text x="578" y="162" class="sans" font-size="12.6" fill="#EDE9FA">scaling into full-stack AI engineering.</text>
+
+  <line x1="578" y1="180" x2="872" y2="180" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="578" y="203" class="mono" font-size="10.4" fill="#A78BFA">→ Expanding:</text>
+  <text x="668" y="203" class="mono" font-size="10.4" fill="#E2DEEF">Web Apps · Mobile · Automations</text>
+  <text x="578" y="224" class="mono" font-size="9.8" fill="#9E97BA">Goal: AI Solutions &amp; Forward-Deployed Engineer</text>
+</svg>
