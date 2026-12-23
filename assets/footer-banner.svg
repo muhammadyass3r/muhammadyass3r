@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 68" width="100%">
+  <defs>
+    <filter id="fglow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="50%" stop-color="#7132FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .out-text {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 31px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      fill: #F8F7FC;
+      stroke: url(#fGrad);
+      stroke-width: 1.4;
+      paint-order: stroke fill;
+      animation: glowFoot 4.2s ease-in-out infinite;
+    }
+    @keyframes glowFoot { 0%, 100% { fill: #F8F7FC; opacity: 0.94; } 50% { fill: #FFFFFF; opacity: 1; } }
+  </style>
+  <rect x="2" y="2" width="916" height="64" rx="14" fill="#0A0910" stroke="url(#fGrad)" stroke-width="1.4"/>
+  <text x="460" y="45" text-anchor="middle" class="out-text" filter="url(#fglow)">Let&#39;s build something that ships.</text>
+</svg>
